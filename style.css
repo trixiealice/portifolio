@@ -149,6 +149,8 @@ h9{
     margin-bottom: 40px;
 
     color: #8d74c7;
+
+    padding: 10px;
 }
 
 .container-projetos{
@@ -247,8 +249,16 @@ footer{
     color: #71678d;
 }
 
-.info-contato strong{
+.info-contato a{
     color: #9d79ff;
+
+    text-decoration: none;
+
+    font-weight: 500;
+}
+
+.info-contato a:hover{
+    text-decoration: underlines;
 }
 
 
